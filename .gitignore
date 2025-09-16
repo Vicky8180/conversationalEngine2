@@ -1,0 +1,24 @@
+# venv
+# myvenv
+# .venv
+# .myvenv
+# ./venv
+# /venv
+# ./_pycache_
+# __pycache__
+
+# ./__pycache__
+
+
+# Virtual environments
+venv/
+.venv/
+myvenv/
+.myvenv/
+
+# Python cache
+__pycache__/
+*/__pycache__/
+
+# Compiled Python files
+*.py[cod]

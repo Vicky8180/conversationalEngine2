@@ -1,0 +1,80 @@
+{
+    "contraindications": {
+        "ibuprofen": {
+            "conditions": [
+                "kidney disease",
+                "heart disease",
+                "stomach ulcers",
+                "high blood pressure"
+            ],
+            "reason": "NSAIDs can worsen kidney function and increase cardiovascular risk"
+        },
+        "acetaminophen": {
+            "conditions": [
+                "liver disease",
+                "alcohol dependency"
+            ],
+            "reason": "Can cause liver damage, especially with existing liver conditions"
+        },
+        "aspirin": {
+            "conditions": [
+                "bleeding disorders",
+                "stomach ulcers",
+                "asthma"
+            ],
+            "reason": "Increases bleeding risk and can trigger asthma attacks"
+        },
+        "naproxen": {
+            "conditions": [
+                "kidney disease",
+                "heart disease",
+                "stomach problems"
+            ],
+            "reason": "NSAID with similar risks to ibuprofen but longer-acting"
+        }
+    },
+    "interactions": {
+        "ibuprofen_warfarin": {
+            "drugs": [
+                "ibuprofen",
+                "warfarin"
+            ],
+            "effect": "Increased bleeding risk",
+            "severity": "high"
+        },
+        "acetaminophen_warfarin": {
+            "drugs": [
+                "acetaminophen",
+                "warfarin"
+            ],
+            "effect": "May enhance anticoagulant effect with chronic use",
+            "severity": "moderate"
+        },
+        "aspirin_sertraline": {
+            "drugs": [
+                "aspirin",
+                "sertraline"
+            ],
+            "effect": "Increased bleeding risk",
+            "severity": "moderate"
+        },
+        "ibuprofen_lisinopril": {
+            "drugs": [
+                "ibuprofen",
+                "lisinopril"
+            ],
+            "effect": "Reduced effectiveness of blood pressure medication",
+            "severity": "moderate"
+        }
+    },
+    "age_restrictions": {
+        "aspirin": {
+            "min_age": 18,
+            "reason": "Risk of Reye's syndrome in children"
+        },
+        "ibuprofen": {
+            "min_age": 6,
+            "reason": "Safety not established in younger children"
+        }
+    }
+}

@@ -1,0 +1,26 @@
+fastapi==0.95.2
+uvicorn==0.22.0
+httpx==0.23.3
+pydantic==1.10.7
+motor==3.3.2  # Updated version
+pymongo>=4.5,<5
+redis==4.5.5  # Add this line
+aioredis==1.3.1  # Downgrade from 2.0.1
+pinecone==6.0.2
+google-generativeai==0.3.1
+python-dotenv==1.0.0
+httpx[http2]
+aiocache
+aiohttp
+python-Levenshtein
+fuzzywuzzy
+numpy
+sentence-transformers
+
+
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==3.2.0
+python-multipart==0.0.6
+dnspython==2.4.2
+pydantic[email]

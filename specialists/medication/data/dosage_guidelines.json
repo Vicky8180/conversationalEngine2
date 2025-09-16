@@ -1,0 +1,99 @@
+{
+    "guidelines": {
+        "gabapentin": {
+            "typical_doses": [
+                "100mg",
+                "300mg",
+                "400mg"
+            ],
+            "max_daily": "3600mg",
+            "frequencies": [
+                "once daily",
+                "twice daily",
+                "three times daily"
+            ],
+            "notes": "Should be titrated gradually to avoid side effects"
+        },
+        "sertraline": {
+            "typical_doses": [
+                "25mg",
+                "50mg",
+                "100mg"
+            ],
+            "max_daily": "200mg",
+            "frequencies": [
+                "once daily"
+            ],
+            "notes": "Usually taken in the morning, may cause initial side effects"
+        },
+        "ibuprofen": {
+            "typical_doses": [
+                "200mg",
+                "400mg",
+                "600mg"
+            ],
+            "max_daily": "2400mg",
+            "frequencies": [
+                "every 6-8 hours",
+                "three times daily"
+            ],
+            "notes": "Take with food to reduce stomach irritation"
+        },
+        "acetaminophen": {
+            "typical_doses": [
+                "325mg",
+                "500mg",
+                "650mg"
+            ],
+            "max_daily": "3000mg",
+            "frequencies": [
+                "every 4-6 hours",
+                "four times daily"
+            ],
+            "notes": "Do not exceed maximum daily dose to avoid liver damage"
+        },
+        "aspirin": {
+            "typical_doses": [
+                "81mg",
+                "325mg"
+            ],
+            "max_daily": "4000mg",
+            "frequencies": [
+                "once daily",
+                "every 4-6 hours"
+            ],
+            "notes": "Low dose (81mg) for cardiovascular protection"
+        }
+    },
+    "age_adjustments": {
+        "elderly": {
+            "general_rule": "Start with lower doses and increase gradually",
+            "specific_drugs": {
+                "gabapentin": "Reduce dose by 25-50% due to decreased kidney function",
+                "sertraline": "Start with 25mg instead of 50mg"
+            }
+        },
+        "pediatric": {
+            "general_rule": "Doses based on weight, not age",
+            "acetaminophen": "10-15mg/kg every 4-6 hours",
+            "ibuprofen": "5-10mg/kg every 6-8 hours"
+        }
+    },
+    "condition_adjustments": {
+        "kidney_disease": {
+            "affected_drugs": [
+                "gabapentin",
+                "ibuprofen",
+                "naproxen"
+            ],
+            "adjustment": "Reduce dose or increase dosing interval"
+        },
+        "liver_disease": {
+            "affected_drugs": [
+                "acetaminophen",
+                "sertraline"
+            ],
+            "adjustment": "Reduce dose significantly"
+        }
+    }
+}

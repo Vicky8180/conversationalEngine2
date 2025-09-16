@@ -1,0 +1,121 @@
+{
+    "drugs": [
+        {
+            "name": "Gabapentin",
+            "generic": "gabapentin",
+            "brand": [
+                "Neurontin"
+            ]
+        },
+        {
+            "name": "Sertraline",
+            "generic": "sertraline",
+            "brand": [
+                "Zoloft"
+            ]
+        },
+        {
+            "name": "Ibuprofen",
+            "generic": "ibuprofen",
+            "brand": [
+                "Advil",
+                "Motrin"
+            ]
+        },
+        {
+            "name": "Acetaminophen",
+            "generic": "acetaminophen",
+            "brand": [
+                "Tylenol"
+            ]
+        },
+        {
+            "name": "Aspirin",
+            "generic": "aspirin",
+            "brand": [
+                "Bayer"
+            ]
+        },
+        {
+            "name": "Naproxen",
+            "generic": "naproxen",
+            "brand": [
+                "Aleve"
+            ]
+        },
+        {
+            "name": "Lisinopril",
+            "generic": "lisinopril",
+            "brand": [
+                "Prinivil",
+                "Zestril"
+            ]
+        },
+        {
+            "name": "Metformin",
+            "generic": "metformin",
+            "brand": [
+                "Glucophage"
+            ]
+        },
+        {
+            "name": "Amlodipine",
+            "generic": "amlodipine",
+            "brand": [
+                "Norvasc"
+            ]
+        },
+        {
+            "name": "Simvastatin",
+            "generic": "simvastatin",
+            "brand": [
+                "Zocor"
+            ]
+        },
+        {
+            "name": "Omeprazole",
+            "generic": "omeprazole",
+            "brand": [
+                "Prilosec"
+            ]
+        },
+        {
+            "name": "Levothyroxine",
+            "generic": "levothyroxine",
+            "brand": [
+                "Synthroid"
+            ]
+        },
+        {
+            "name": "Hydrochlorothiazide",
+            "generic": "hydrochlorothiazide",
+            "brand": [
+                "Microzide"
+            ]
+        },
+        {
+            "name": "Losartan",
+            "generic": "losartan",
+            "brand": [
+                "Cozaar"
+            ]
+        },
+        {
+            "name": "Fluoxetine",
+            "generic": "fluoxetine",
+            "brand": [
+                "Prozac"
+            ]
+        }
+    ],
+    "aliases": {
+        "paracetamol": "acetaminophen",
+        "advil": "ibuprofen",
+        "motrin": "ibuprofen",
+        "tylenol": "acetaminophen",
+        "aleve": "naproxen",
+        "prozac": "fluoxetine",
+        "zoloft": "sertraline",
+        "neurontin": "gabapentin"
+    }
+}
